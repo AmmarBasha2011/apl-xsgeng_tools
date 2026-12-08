@@ -1,0 +1,20 @@
+{
+  "name": "xsgeng_tools",
+  "package": "xsgeng-tools",
+  "version": "1.0.0",
+  "title": "مكتبة xsgeng_tools — مكتبة mytools للغة APL للغة APL",
+  "description": "مكتبة mytools للغة APL. كلمات عربية للغة APL تلف حزمة mytools.",
+  "entry": "xsgeng_tools_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "xsgeng-tools"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "xsgeng_tools"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-xsgeng_tools"
+}
